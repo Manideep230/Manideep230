@@ -1,9 +1,11 @@
 ![Manideep Juvvala — Full-stack development and applied AI](https://github.com/user-attachments/assets/cf8ed906-877a-498f-b977-76750185b6c2)
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/juvvala-manideep"><strong>Connect on LinkedIn ↗</strong></a> &nbsp; · &nbsp;
-  <a href="#featured-projects">Featured projects</a> &nbsp; · &nbsp;
-  <a href="https://github.com/Manideep230?tab=repositories">All repositories ↗</a>
+  <a href="https://manideep-juvvala.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/juvvala-manideep"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="https://leetcode.com/u/Manideep_Juvvala/"><strong>LeetCode</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.hackerrank.com/profile/manideepjuvvala1"><strong>HackerRank</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:manideepjuvvala215@gmail.com"><strong>Email</strong></a>
 </p>
 
 I build **web and mobile apps that give people feedback as they practice**. That might mean hearing a cue mid-workout, seeing what a database query returns or understanding why an exam answer earned its score.
@@ -69,3 +71,8 @@ A [routing graph](https://github.com/Manideep230/Task3/blob/main/support_assista
 The [pipeline](https://github.com/Manideep230/Task1/blob/main/data_pipeline/src/main.py) converts price strings, star ratings and stock labels into consistent values. Compare the [cleaned catalog](https://github.com/Manideep230/Task1/blob/main/data_pipeline/data/cleaned_books.csv) with the [SQL queries](https://github.com/Manideep230/Task1/blob/main/data_pipeline/sql/analysis_queries.sql) and [saved results](https://github.com/Manideep230/Task1/blob/main/data_pipeline/sql/query_results.txt).
 
 </details>
+
+<p align="center">
+  <a href="#featured-projects">Featured projects</a> &nbsp; · &nbsp;
+  <a href="https://github.com/Manideep230?tab=repositories">All repositories ↗</a>
+</p>
